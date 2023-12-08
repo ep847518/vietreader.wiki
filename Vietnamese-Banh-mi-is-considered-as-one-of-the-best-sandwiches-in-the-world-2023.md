@@ -1,0 +1,4 @@
+ CNN announced the list of 24 best sandwiches in the world in 2023, banh mi is the only representative from Vietnam.
+
+ The list was published on April 20 to help visitors have more choices of dishes for their upcoming trip. CNN said visitors can easily find banh mi at sidewalk stalls and food trucks on every street. This is not only a favorite dish in the country but also known and loved by many international guests.
+[https://vietreader.com/2023/04/29/vietnamese-banh-mi-is-considered-as-one-of-the-best-sandwiches-in-the-world-2023.html](https://vietreader.com/2023/04/29/vietnamese-banh-mi-is-considered-as-one-of-the-best-sandwiches-in-the-world-2023.html)

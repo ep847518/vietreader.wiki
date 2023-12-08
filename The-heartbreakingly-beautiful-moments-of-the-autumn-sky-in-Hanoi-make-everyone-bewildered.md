@@ -1,0 +1,4 @@
+In the list of the world’s most ideal destinations in the fall of 2022 voted by CNN, Hanoi is considered an “interesting bright spot” that is not to be missed when coming to Vietnam.
+
+Autumn always captivates people not only because of the poetic natural scenery but also the mild weather that is very pleasing to people. You may have experienced the wonderful scenery of autumn in many countries and regions, but one thing is certain Hanoi in autumn is a very unique beauty that is hard to find anywhere else.
+[https://vietreader.com/2022/09/13/the-heartbreakingly-beautiful-moments-of-the-autumn-sky-in-hanoi-make-everyone-bewildered.html](https://vietreader.com/2022/09/13/the-heartbreakingly-beautiful-moments-of-the-autumn-sky-in-hanoi-make-everyone-bewildered.html)
